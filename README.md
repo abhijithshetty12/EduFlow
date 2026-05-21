@@ -1,73 +1,74 @@
-# React + TypeScript + Vite
+# 🏫 EduFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=flat&logo=vercel&logoColor=white)](https://example.com/)
+![React](https://img.shields.io/badge/React_18-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript_5-3178C6?style=flat&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite_5-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Database-FFFFFF?style=flat&logo=firebase&logoColor=orange)
 
-Currently, two official plugins are available:
+**EduFlow** is a modern education management platform built to help students, administrators, and institutions streamline learning workflows. It provides a clean, role-based experience for managing onboarding, compliance, course registration, payments, documents, notifications, and AI-powered support—backed by **Firebase** for authentication and data storage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **🔐 Secure Authentication & Roles**: Firebase-powered sign-in with role-based access for admin and users.
+* **🧭 Guided Onboarding**: Step-by-step onboarding completion to get users started quickly.
+* **📄 Documents & Compliance**: Upload and manage compliance-related information through dedicated pages.
+* **🎓 Course Registration**: Register and manage courses with an easy UI flow.
+* **💳 Payments & Transaction History**: View payment pages and transaction history.
+* **🔔 Notifications Center**: Keep track of important updates.
+* **🤖 AI Support (Gemini)**: Context-aware support using Gemini integration.
+* **📱 Responsive UI**: Designed to work smoothly across desktop and mobile screens.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠 Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Category | Tools |
+| :--- | :--- |
+| **Frontend** | React 18, TypeScript, Vite |
+| **Styling** | Tailwind CSS |
+| **Backend/Auth** | Firebase (Authentication + Database/Firestore) |
+| **AI** | Gemini API |
+| **Routing** | React Router |
+| **Deployment** | Vercel |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🖼️ Interface Preview
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Core Experience
+| **Login & Security** | **Dashboard / Landing** |
+| :---: | :---: |
+| <img src="/screenshots/login-page.png" /> | <img src="/screenshots/hero-section.png" /> |
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Student / User Flow
+| **Profile & Insights** | **Course Registration** |
+| :---: | :---: |
+| <img src="/screenshots/profile-page.png" /> | <img src="/screenshots/course-registration.png" /> |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Admin Experience
+| **Admin Dashboard** | **User / Applications Management** |
+| :---: | :---: |
+| <img src="/screenshots/admin-dashboard.png" /> | <img src="/screenshots/admin-applications.png" /> |
+
+
+---
+
+## 👨‍💻 Author
+
+**Abhijith Shetty** *Front-End Web Developer*
+
+> "Passionate about building modern, user-friendly web applications that blend creativity with technology."
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhijithshetty12)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abhijithshetty12)
+
+---
+
+## 🌟 Show Your Support
+
+If you find this project helpful or like the design, please give it a ⭐ on **GitHub**! It helps the project gain more visibility and motivates me to keep adding new features.
+
