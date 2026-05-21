@@ -37,23 +37,75 @@
 
 ---
 
-## 🖼️ Interface Preview
+## 📸 Interface Previews
 
-### Core Experience
-| **Login & Security** | **Dashboard / Landing** |
-| :---: | :---: |
-| <img src="/screenshots/login-page.png" /> | <img src="/screenshots/hero-section.png" /> |
+<details open>
+<summary><b>View Light Mode</b></summary>
+<br />
 
-### Student / User Flow
-| **Profile & Insights** | **Course Registration** |
-| :---: | :---: |
-| <img src="/screenshots/profile-page.png" /> | <img src="/screenshots/course-registration.png" /> |
+### Core (Landing)
+<p align="center">
+  <img src="/screenshots/Hero-Section.png" width="800" alt="EduFlow Hero Section (Light)" />
+  <br />
+  <em>Hero section for the main landing and navigation.</em>
+</p>
 
-### Admin Experience
-| **Admin Dashboard** | **User / Applications Management** |
-| :---: | :---: |
-| <img src="/screenshots/admin-dashboard.png" /> | <img src="/screenshots/admin-applications.png" /> |
+### Role Selection & Login
+<p align="center">
+  <img src="/screenshots/Role-Selection.png" width="800" alt="EduFlow Role Selection (Light)" />
+  <br />
+  <em>Choose a role to access the correct dashboard.</em>
+</p>
 
+<p align="center">
+  <img src="/screenshots/Student-Cmd-Center/Student-Cmd-Login.png" width="800" alt="EduFlow Student Login (Light)" />
+  <br />
+  <em>Student / user authentication entry point.</em>
+</p>
+
+<p align="center">
+  <img src="/screenshots/Admin/Admin-Login.png" width="800" alt="EduFlow Admin Login (Light)" />
+  <br />
+  <em>Admin authentication screen.</em>
+</p>
+
+</details>
+
+<details>
+<summary><b>View Dark Mode</b></summary>
+<br />
+
+<p align="center">
+  <img src="/screenshots/Student-Cmd-Center/Stud-Dashboard.png" width="800" alt="EduFlow Dashboard (Dark)" />
+  <br />
+  <em>Student command center dashboard overview.</em>
+</p>
+
+<p align="center">
+  <img src="/screenshots/Student-Cmd-Center/Stud-Courses.png" width="800" alt="EduFlow Courses (Dark)" />
+  <br />
+  <em>Course browsing and registration flow.</em>
+</p>
+
+<p align="center">
+  <img src="/screenshots/Student-Cmd-Center/Stud-Docs.png" width="800" alt="EduFlow Documents (Dark)" />
+  <br />
+  <em>Documents management for the student profile.</em>
+</p>
+
+<p align="center">
+  <img src="/screenshots/Admin/Admin-Dashboard.png" width="800" alt="EduFlow Admin Dashboard (Dark)" />
+  <br />
+  <em>Admin dashboard with key operational metrics.</em>
+</p>
+
+<p align="center">
+  <img src="/screenshots/Admin/Admin-Applications.png" width="800" alt="EduFlow Applications Management (Dark)" />
+  <br />
+  <em>Applications management for admins.</em>
+</p>
+
+</details>
 
 ---
 
