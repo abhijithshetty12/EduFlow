@@ -40,7 +40,7 @@
 ## 📸 Interface Previews
 
 <details open>
-<summary><b>View Light Mode</b></summary>
+<summary><b>View Admin Portal</b></summary>
 <br />
 
 ### Core (Landing)
@@ -72,7 +72,7 @@
 </details>
 
 <details>
-<summary><b>View Dark Mode</b></summary>
+<summary><b>View Student Command Center</b></summary>
 <br />
 
 <p align="center">
